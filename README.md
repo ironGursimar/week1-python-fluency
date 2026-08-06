@@ -138,10 +138,10 @@ week1-python-fluency/
 │── requirements.txt
 │── .gitignore
 └── screenshots/
-    ├── code.png
-    ├── output.png
-    ├── numbers-file.png
-    └── github.png
+    ├── code1.png
+    ├── code2.png
+    ├── code3.png
+    └── output.png
 ```
 
 ---
@@ -230,30 +230,35 @@ Error: File 'missing.txt' not found.
 ```
 
 ---
-
 # Screenshots
 
-## Main Code
+## Code - Part 1
 
-![Main Code](screenshots/code.png)
+![Code Part 1](screenshots/code1.png)
+
+---
+
+## Code - Part 2
+
+![Code Part 2](screenshots/code2.png)
+
+---
+
+## Code - Part 3
+
+![Code Part 3](screenshots/code3.png)
+
+---
+
+## Code - Part 4
+
+![Code Part 4](screenshots/code4.png)
 
 ---
 
 ## Program Output
 
 ![Program Output](screenshots/output.png)
-
----
-
-## numbers.txt
-
-![numbers.txt](screenshots/numbers-file.png)
-
----
-
-## GitHub Repository
-
-![GitHub Repository](screenshots/github.png)
 
 ---
 
